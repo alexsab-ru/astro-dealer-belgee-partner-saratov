@@ -337,28 +337,4 @@
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
-  <item>
-    <id>Y4K8722Z9TB319396</id>
-    <link>https://belgee-partner-saratov.ru/cars/belgee-x70-15-at-150-hp-style-white-2026/</link>
-    <brand>Belgee</brand>
-    <model>X70</model>
-    <year>2026</year>
-    <title>Belgee X70 Style 2026</title>
-    <image_link>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8722Z9TB319396/0/full.webp?v=2ada72c97286</image_link>
-    <price>2745990 RUB</price>
-    <sale_price>2090990 RUB</sale_price>
-    <min_price>2090990 RUB</min_price>
-    <max_price>2745990 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Belgee X70, Style, 1.5 AT (150 л.с.), 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>Y4K8722Z9TB319396</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
 </channel>
