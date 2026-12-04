@@ -116,6 +116,26 @@
       </images>
     </car>
     <car>
+      <unique_id>Y4K8622Z4TBB01775</unique_id>
+      <url>https://belgee-partner-saratov.ru/cars/belgee-x50-15-at-122-hp-active-black-metallic-2026/</url>
+      <mark_id>Belgee</mark_id>
+      <folder_id>X50</folder_id>
+      <year>2026</year>
+      <vin>Y4K8622Z4TBB01775</vin>
+      <price>2199990</price>
+      <sale_price>2099990</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>100000</max_benefit>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Belgee X50, Актив, 1.5 AT (122 л.с.), 2026 г.</description>
+      <images>
+        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z4TBB01775/0/full.webp?v=b73983112a50</image>
+        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z4TBB01775/1/full.webp?v=fe16b070437e</image>
+      </images>
+    </car>
+    <car>
       <unique_id>Y4K8622Z5TB948303</unique_id>
       <url>https://belgee-partner-saratov.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-red-2026/</url>
       <mark_id>Belgee</mark_id>
@@ -140,6 +160,8 @@
         <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z5TB948303/5/full.webp?v=09cd75e7db40</image>
         <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z5TB948303/6/full.webp?v=7c57a0b9d72e</image>
         <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z5TB948303/7/full.webp?v=28e2e5e0664f</image>
+        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z5TB948303/8/full.webp?v=89349caf6228</image>
+        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z5TB948303/9/full.webp?v=8bdcd7a2bf46</image>
       </images>
     </car>
     <car>
