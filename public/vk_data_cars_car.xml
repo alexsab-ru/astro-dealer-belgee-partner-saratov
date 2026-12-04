@@ -133,6 +133,8 @@
       <images>
         <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z4TBB01775/0/full.webp?v=b73983112a50</image>
         <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z4TBB01775/1/full.webp?v=fe16b070437e</image>
+        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z4TBB01775/2/full.webp?v=b7122bdb15c4</image>
+        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z4TBB01775/3/full.webp?v=834c2bfcfd68</image>
       </images>
     </car>
     <car>
@@ -162,6 +164,8 @@
         <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z5TB948303/7/full.webp?v=28e2e5e0664f</image>
         <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z5TB948303/8/full.webp?v=89349caf6228</image>
         <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z5TB948303/9/full.webp?v=8bdcd7a2bf46</image>
+        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z5TB948303/10/full.webp?v=74209d6d4306</image>
+        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z5TB948303/11/full.webp?v=cd7a821010bd</image>
       </images>
     </car>
     <car>
@@ -316,42 +320,6 @@
         <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z0TB950708/18/full.webp?v=586e85412ecb</image>
         <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z0TB950708/19/full.webp?v=cb9e5605cee3</image>
         <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z0TB950708/20/full.webp?v=2bf6dfdd0d98</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>Y4K86C2Z2TB950533</unique_id>
-      <url>https://belgee-partner-saratov.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-grey-2026/</url>
-      <mark_id>Belgee</mark_id>
-      <folder_id>X50+</folder_id>
-      <year>2026</year>
-      <vin>Y4K86C2Z2TB950533</vin>
-      <price>2699990</price>
-      <sale_price>2010990</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>689000</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Belgee X50+, Престиж, 1.5 AMT (147 л.с.), 2026 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/0/full.webp?v=f74bff6c3a8a</image>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/1/full.webp?v=aab16bf7f4d4</image>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/2/full.webp?v=00e13e1f6836</image>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/3/full.webp?v=5b441d92e159</image>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/4/full.webp?v=3cc0178227da</image>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/5/full.webp?v=6f5ffb17bf17</image>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/6/full.webp?v=2b20ef434671</image>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/7/full.webp?v=4cec13a15f24</image>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/8/full.webp?v=ee39b44b12cb</image>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/9/full.webp?v=e9465ee57a42</image>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/10/full.webp?v=ea0fd91810f9</image>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/11/full.webp?v=96eee39459b7</image>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/12/full.webp?v=ccfee410b5c4</image>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/13/full.webp?v=b9555c6d42ae</image>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/14/full.webp?v=edd8ee344442</image>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/15/full.webp?v=ac7cf9685947</image>
-        <image>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z2TB950533/16/full.webp?v=683f2163e83d</image>
       </images>
     </car>
     <car>
