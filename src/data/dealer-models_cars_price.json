@@ -1,6 +1,12 @@
 [
   {
     "brand": "Belgee",
+    "model": "S50",
+    "price": 2045990,
+    "benefit": 300000
+  },
+  {
+    "brand": "Belgee",
     "model": "X50",
     "price": 2099990,
     "benefit": 100000
@@ -10,5 +16,11 @@
     "model": "X50+",
     "price": 2010990,
     "benefit": 749000
+  },
+  {
+    "brand": "Belgee",
+    "model": "X70",
+    "price": 1929990,
+    "benefit": 680000
   }
 ]
