@@ -74,30 +74,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>Y4K8622Z4TBB01775</id>
-    <link>https://belgee-partner-saratov.ru/cars/belgee-x50-15-at-122-hp-active-black-metallic-2026/</link>
-    <brand>Belgee</brand>
-    <model>X50</model>
-    <year>2026</year>
-    <title>Belgee X50 Актив 2026</title>
-    <image_link>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K8622Z4TBB01775/0/full.webp?v=33110c28d3cf</image_link>
-    <price>2199990 RUB</price>
-    <sale_price>2099990 RUB</sale_price>
-    <min_price>2099990 RUB</min_price>
-    <max_price>2199990 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Belgee X50, Актив, 1.5 AT (122 л.с.), 2026 г.</description>
-    <exterior_color>Черный металлик</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>Y4K8622Z4TBB01775</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>Y4K8622Z5TB948303</id>
     <link>https://belgee-partner-saratov.ru/cars/belgee-x50-plus-15-amt-147-hp-prestige-red-2026/</link>
     <brand>Belgee</brand>
@@ -291,7 +267,7 @@
   </item>
   <item>
     <id>Y4K86C2Z7TB950771</id>
-    <link>https://belgee-partner-saratov.ru/cars/belgee-x50-plus-15-amt-147-hp-style-silver-2026/</link>
+    <link>https://belgee-partner-saratov.ru/cars/belgee-x50-plus-15-amt-147-hp-style-grey-2026/</link>
     <brand>Belgee</brand>
     <model>X50+</model>
     <year>2026</year>
@@ -303,7 +279,7 @@
     <max_price>2509990 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г.</description>
-    <exterior_color>Серебряный</exterior_color>
+    <exterior_color>Серый</exterior_color>
     <mileage>
       <value>0</value>
       <unit>KM</unit>
@@ -320,7 +296,7 @@
     <model>X50+</model>
     <year>2026</year>
     <title>Belgee X50+ Стиль 2026</title>
-    <image_link>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z7TB949166/0/full.webp?v=264f37b85aca</image_link>
+    <image_link>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z7TB950771/0/full.webp?v=d9725b194414</image_link>
     <price>2509990 RUB</price>
     <sale_price>2219990 RUB</sale_price>
     <min_price>2219990 RUB</min_price>
@@ -334,30 +310,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>Y4K86C2Z8TB951993</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>Y4K86C2Z8TB952108</id>
-    <link>https://belgee-partner-saratov.ru/cars/belgee-x50-plus-15-amt-147-hp-style-silver-2026/</link>
-    <brand>Belgee</brand>
-    <model>X50+</model>
-    <year>2026</year>
-    <title>Belgee X50+ Стиль 2026</title>
-    <image_link>https://img.upspace.ru/cars/belgee-partner-saratov.ru/new/Y4K86C2Z7TB950771/0/full.webp?v=d9725b194414</image_link>
-    <price>2509990 RUB</price>
-    <sale_price>2219990 RUB</sale_price>
-    <min_price>2219990 RUB</min_price>
-    <max_price>2509990 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Belgee X50+, Стиль, 1.5 AMT (147 л.с.), 2026 г.</description>
-    <exterior_color>Серебряный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>Y4K86C2Z8TB952108</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
