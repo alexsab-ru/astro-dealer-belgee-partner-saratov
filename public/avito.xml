@@ -1118,146 +1118,6 @@
 		<VideoFileURL />
 	</Ad>
 	<Ad>
-		<Id>c2081b4ae4a74eea21dee9170a2c87c5</Id>
-		<Address>Саратов, Усть-Курдюмское шоссе, 23</Address>
-		<CarType>Новые</CarType>
-		<Availability>в наличии</Availability>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<Category>Автомобили</Category>
-		<Description>ЗИМНИЕ ШИНЫ В ПОДАРОК только до конца месяца!
-
-Партнер-Авто Саратов официальный дилер BELGEE в Саратове!
-
- Наш адрес: Саратов, Усть-Курдюмское шоссе, зд. 23
-
-
-Услуги сервисного центра:
-
-⚡ сервисное обслуживание
-
-⚡ «шинный отель» 
-
-⚡ установка дополнительного оборудования и аксессуаров
-
-⚡ предоставляется гарантия качества 
-
-
-
-Услуги отдела продаж: 
-
-⚡ обмен Вашего автомобиля с пробегом на новый
-
-⚡ разнообразные маршруты пробной поездки на тестовых автомобилях
-
-
-
-Предоставляем нашим клиентам следующие возможности:
-
-⚡ приобрести автомобиль в Кредит или в Лизинг
-
-⚡ заключить договоры Страхования
-
-
-
- Позвоните прямо сейчас и получите индивидуальные условия приобретения 
-
-❗Комфорт с гарантией качества до 5 лет или до 150 000 км ❗
-
-
-
-
-
-Указанная цена в договоре-купли продажи нового автомобиля получается: при одновременной покупке дополнительного оборудования, заключения договора страхования КАСКО и обмена вашего автомобиля на новый. Цена не включает стоимость дополнительного оборудования. 
-
-
-
-
-
-☝️ На цену нового автомобиля в договоре купли-продажи влияют:
-
-срок владения, оценка и название марки автомобиля с пробегом, который будет сдаваться в учет стоимости нового
-
-перечень дополнительного оборудования и аксессуаров, который будет приобретаться при покупке нового автомобиля
-
-стоимость договора страхования КАСКО, который будет приобретаться при покупке нового автомобиля
-
-
-
-В выше указанных расчетах стоимости автомобиля учтен следующий список дополнительного оборудования и аксессуаров:
-
-- защита картера двигателя
-
-- защитная сетка радиатора
-
-- коврики
-
-- брызговики
-
-- подкрылк
-
-- полная антикоррозионная обработка арок и дна автомобиля
-
-- сигнализация с автозапуском и управлением со смартфона
-
-❗❗ Список опций можно менять по согласованию с продавцом-консультантом ❗❗ 
-
-
-
-
-
-
-
-
-
-Выгоды:
-
-1. При покупке указанного дополнительного оборудования цена на новый автомобиль уменьшится на 160 т.р.(зависит от перечня приобретаемого дополнительного оборудования и аксессуаров).
-
-2. При сдаче автомобиля с пробегом цена на новый автомобиль уменьшится на 425 т.р. — (размер уменьшения зависит от срока владения, марки автомобиля с пробегом, его комплектации, года выпуска и технического состояния).
-
-3. При покупке полиса КАСКО цена на новый автомобиль в договоре уменьшится на 30 т.р. (размер уменьшения зависит от стоимости полиса, возраста и стажа допущенных к управлению водителей).
-
-
-
-
-
-☝️ Использование выгод не является условием приобретения автомобиля. Подробные условия предоставления выгод уточняйте у продавца-консультанта 
-
-
-
-☝️ При покупке автомобиля в кредит оценивайте свои финансовые возможности и риски, изучите все условия кредита (займа).
-
-
-
-☝️ Изложенная информация не является офертой, в том числе о комплектации автомобиля, носит исключительно справочный характер и может быть изменена. Все условия обязательств сторон определяются в заключаемом договоре купли продажи. Требуется согласование наличия, наименования и количества товара с продавцом-консультантом 
-
-
-
-☝️ Гарантия качества предоставляется продавцом. Некоторые компоненты автомобиля не покрываются гарантией.</Description>
-		<Price>2699990</Price>
-		<TradeinDiscount>100000</TradeinDiscount>
-		<CreditDiscount>150000</CreditDiscount>
-		<InsuranceDiscount />
-		<MaxDiscount>689000</MaxDiscount>
-		<Color>Серебряный</Color>
-		<Images />
-		<Make>Belgee</Make>
-		<Model>X50+</Model>
-		<GenerationId>22573975</GenerationId>
-		<ModificationId>22573976</ModificationId>
-		<ComplectationId>22573977</ComplectationId>
-		<FuelType>Бензин</FuelType>
-		<Transmission>Робот</Transmission>
-		<Year>2026</Year>
-		<Doors>5</Doors>
-		<BodyType>Внедорожник</BodyType>
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<VIN>Y4K8622Z7TB950179</VIN>
-		<VideoURL />
-		<VideoFileURL />
-	</Ad>
-	<Ad>
 		<Id>8bf6246e5378a50e0bab6a96cc31d7da</Id>
 		<Address>Саратов, Усть-Курдюмское шоссе, 23</Address>
 		<CarType>Новые</CarType>
@@ -1394,6 +1254,146 @@
 		<DriveType>Передний</DriveType>
 		<WheelType>Левый</WheelType>
 		<VIN>Y4K8622ZXTB950175</VIN>
+		<VideoURL />
+		<VideoFileURL />
+	</Ad>
+	<Ad>
+		<Id>c2081b4ae4a74eea21dee9170a2c87c5</Id>
+		<Address>Саратов, Усть-Курдюмское шоссе, 23</Address>
+		<CarType>Новые</CarType>
+		<Availability>в наличии</Availability>
+		<OnlyOnAvito>Нет</OnlyOnAvito>
+		<Category>Автомобили</Category>
+		<Description>ЗИМНИЕ ШИНЫ В ПОДАРОК только до конца месяца!
+
+Партнер-Авто Саратов официальный дилер BELGEE в Саратове!
+
+ Наш адрес: Саратов, Усть-Курдюмское шоссе, зд. 23
+
+
+Услуги сервисного центра:
+
+⚡ сервисное обслуживание
+
+⚡ «шинный отель» 
+
+⚡ установка дополнительного оборудования и аксессуаров
+
+⚡ предоставляется гарантия качества 
+
+
+
+Услуги отдела продаж: 
+
+⚡ обмен Вашего автомобиля с пробегом на новый
+
+⚡ разнообразные маршруты пробной поездки на тестовых автомобилях
+
+
+
+Предоставляем нашим клиентам следующие возможности:
+
+⚡ приобрести автомобиль в Кредит или в Лизинг
+
+⚡ заключить договоры Страхования
+
+
+
+ Позвоните прямо сейчас и получите индивидуальные условия приобретения 
+
+❗Комфорт с гарантией качества до 5 лет или до 150 000 км ❗
+
+
+
+
+
+Указанная цена в договоре-купли продажи нового автомобиля получается: при одновременной покупке дополнительного оборудования, заключения договора страхования КАСКО и обмена вашего автомобиля на новый. Цена не включает стоимость дополнительного оборудования. 
+
+
+
+
+
+☝️ На цену нового автомобиля в договоре купли-продажи влияют:
+
+срок владения, оценка и название марки автомобиля с пробегом, который будет сдаваться в учет стоимости нового
+
+перечень дополнительного оборудования и аксессуаров, который будет приобретаться при покупке нового автомобиля
+
+стоимость договора страхования КАСКО, который будет приобретаться при покупке нового автомобиля
+
+
+
+В выше указанных расчетах стоимости автомобиля учтен следующий список дополнительного оборудования и аксессуаров:
+
+- защита картера двигателя
+
+- защитная сетка радиатора
+
+- коврики
+
+- брызговики
+
+- подкрылк
+
+- полная антикоррозионная обработка арок и дна автомобиля
+
+- сигнализация с автозапуском и управлением со смартфона
+
+❗❗ Список опций можно менять по согласованию с продавцом-консультантом ❗❗ 
+
+
+
+
+
+
+
+
+
+Выгоды:
+
+1. При покупке указанного дополнительного оборудования цена на новый автомобиль уменьшится на 160 т.р.(зависит от перечня приобретаемого дополнительного оборудования и аксессуаров).
+
+2. При сдаче автомобиля с пробегом цена на новый автомобиль уменьшится на 425 т.р. — (размер уменьшения зависит от срока владения, марки автомобиля с пробегом, его комплектации, года выпуска и технического состояния).
+
+3. При покупке полиса КАСКО цена на новый автомобиль в договоре уменьшится на 30 т.р. (размер уменьшения зависит от стоимости полиса, возраста и стажа допущенных к управлению водителей).
+
+
+
+
+
+☝️ Использование выгод не является условием приобретения автомобиля. Подробные условия предоставления выгод уточняйте у продавца-консультанта 
+
+
+
+☝️ При покупке автомобиля в кредит оценивайте свои финансовые возможности и риски, изучите все условия кредита (займа).
+
+
+
+☝️ Изложенная информация не является офертой, в том числе о комплектации автомобиля, носит исключительно справочный характер и может быть изменена. Все условия обязательств сторон определяются в заключаемом договоре купли продажи. Требуется согласование наличия, наименования и количества товара с продавцом-консультантом 
+
+
+
+☝️ Гарантия качества предоставляется продавцом. Некоторые компоненты автомобиля не покрываются гарантией.</Description>
+		<Price>2699990</Price>
+		<TradeinDiscount>100000</TradeinDiscount>
+		<CreditDiscount>150000</CreditDiscount>
+		<InsuranceDiscount />
+		<MaxDiscount>689000</MaxDiscount>
+		<Color>Серебряный</Color>
+		<Images />
+		<Make>Belgee</Make>
+		<Model>X50+</Model>
+		<GenerationId>22573975</GenerationId>
+		<ModificationId>22573976</ModificationId>
+		<ComplectationId>22573977</ComplectationId>
+		<FuelType>Бензин</FuelType>
+		<Transmission>Робот</Transmission>
+		<Year>2026</Year>
+		<Doors>5</Doors>
+		<BodyType>Внедорожник</BodyType>
+		<DriveType>Передний</DriveType>
+		<WheelType>Левый</WheelType>
+		<VIN>Y4K8622Z7TB950179</VIN>
 		<VideoURL />
 		<VideoFileURL />
 	</Ad>
@@ -1872,164 +1872,6 @@
 		<VideoFileURL />
 	</Ad>
 	<Ad>
-		<Id>ce622f2bdc8185d32356b2c030e8f389</Id>
-		<Address>Саратов, Усть-Курдюмское шоссе, 23</Address>
-		<CarType>Новые</CarType>
-		<Availability>в наличии</Availability>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<Category>Автомобили</Category>
-		<Description>ЗИМНИЕ ШИНЫ В ПОДАРОК только до конца месяца!
-
-Партнер-Авто Саратов официальный дилер BELGEE в Саратове!
-
- Наш адрес: Саратов, Усть-Курдюмское шоссе, зд. 23
-
-
-Услуги сервисного центра:
-
-⚡ сервисное обслуживание
-
-⚡ «шинный отель» 
-
-⚡ установка дополнительного оборудования и аксессуаров
-
-⚡ предоставляется гарантия качества 
-
-
-
-Услуги отдела продаж: 
-
-⚡ обмен Вашего автомобиля с пробегом на новый
-
-⚡ разнообразные маршруты пробной поездки на тестовых автомобилях
-
-
-
-Предоставляем нашим клиентам следующие возможности:
-
-⚡ приобрести автомобиль в Кредит или в Лизинг
-
-⚡ заключить договоры Страхования
-
-
-
- Позвоните прямо сейчас и получите индивидуальные условия приобретения 
-
-❗Комфорт с гарантией качества до 5 лет или до 150 000 км ❗
-
-
-
-
-
-Указанная цена в договоре-купли продажи нового автомобиля получается: при одновременной покупке дополнительного оборудования, заключения договора страхования КАСКО и обмена вашего автомобиля на новый. Цена не включает стоимость дополнительного оборудования. 
-
-
-
-
-
-☝️ На цену нового автомобиля в договоре купли-продажи влияют:
-
-срок владения, оценка и название марки автомобиля с пробегом, который будет сдаваться в учет стоимости нового
-
-перечень дополнительного оборудования и аксессуаров, который будет приобретаться при покупке нового автомобиля
-
-стоимость договора страхования КАСКО, который будет приобретаться при покупке нового автомобиля
-
-
-
-В выше указанных расчетах стоимости автомобиля учтен следующий список дополнительного оборудования и аксессуаров:
-
-- защита картера двигателя
-
-- защитная сетка радиатора
-
-- коврики
-
-- брызговики
-
-- подкрылк
-
-- полная антикоррозионная обработка арок и дна автомобиля
-
-- сигнализация с автозапуском и управлением со смартфона
-
-❗❗ Список опций можно менять по согласованию с продавцом-консультантом ❗❗ 
-
-
-
-
-
-
-
-
-
-Выгоды:
-
-1. При покупке указанного дополнительного оборудования цена на новый автомобиль уменьшится на 160 т.р.(зависит от перечня приобретаемого дополнительного оборудования и аксессуаров).
-
-2. При сдаче автомобиля с пробегом цена на новый автомобиль уменьшится на 425 т.р. — (размер уменьшения зависит от срока владения, марки автомобиля с пробегом, его комплектации, года выпуска и технического состояния).
-
-3. При покупке полиса КАСКО цена на новый автомобиль в договоре уменьшится на 30 т.р. (размер уменьшения зависит от стоимости полиса, возраста и стажа допущенных к управлению водителей).
-
-
-
-
-
-☝️ Использование выгод не является условием приобретения автомобиля. Подробные условия предоставления выгод уточняйте у продавца-консультанта 
-
-
-
-☝️ При покупке автомобиля в кредит оценивайте свои финансовые возможности и риски, изучите все условия кредита (займа).
-
-
-
-☝️ Изложенная информация не является офертой, в том числе о комплектации автомобиля, носит исключительно справочный характер и может быть изменена. Все условия обязательств сторон определяются в заключаемом договоре купли продажи. Требуется согласование наличия, наименования и количества товара с продавцом-консультантом 
-
-
-
-☝️ Гарантия качества предоставляется продавцом. Некоторые компоненты автомобиля не покрываются гарантией.</Description>
-		<Price>2699990</Price>
-		<TradeinDiscount>100000</TradeinDiscount>
-		<CreditDiscount>150000</CreditDiscount>
-		<InsuranceDiscount />
-		<MaxDiscount>689000</MaxDiscount>
-		<Color>Серый</Color>
-		<Images>
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/9f141a3e62538ef6c5636bb953346914.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/863de35936bc282eebc2484178158281.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/a25761e4f4bcdc6ade755e32f4b013b6.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/06d5b4789c1c2ae494e76454aa5c602b.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/1f44521a409b92168496c7dc7797a9bf.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/ec3b760aaec6149fc6a9496bd13b2382.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/d3dd139801ffd11ea61cfe238fcb7553.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/3f9068bc43c1d94a2af417c97a76cc60.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/0192b1f0b115bb75f50078413847e10e.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/19ea77f04985b83e726bcca267bc2787.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/8446981f54eabfca6d0685d30b25cf04.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/8c6c38caf62ce366c85a20f981ea164d.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/7a057d152821b687cf38c3ce6daec62c.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/1130e02278f53cef5808365d7597a218.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/6b3fd096ffb7a6d642bf1107e4be44f0.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/9445e48678792db05d584af7fbf7d504.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z3TB950587/cc27badea01a5162cf3b7a951db8c70b.jpg" />
-		</Images>
-		<Make>Belgee</Make>
-		<Model>X50+</Model>
-		<GenerationId>22573975</GenerationId>
-		<ModificationId>22573976</ModificationId>
-		<ComplectationId>22573977</ComplectationId>
-		<FuelType>Бензин</FuelType>
-		<Transmission>Робот</Transmission>
-		<Year>2026</Year>
-		<Doors>5</Doors>
-		<BodyType>Внедорожник</BodyType>
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<VIN>Y4K86C2Z3TB950587</VIN>
-		<VideoURL />
-		<VideoFileURL />
-	</Ad>
-	<Ad>
 		<Id>29bd59482d1089c721e0e27838e94454</Id>
 		<Address>Саратов, Усть-Курдюмское шоссе, 23</Address>
 		<CarType>Новые</CarType>
@@ -2355,7 +2197,7 @@
 		<VideoFileURL />
 	</Ad>
 	<Ad>
-		<Id>79b37015ab2d45b652f6450cdee71d3f</Id>
+		<Id>6a40db9e90777b9e1c80460760a7cd41</Id>
 		<Address>Саратов, Усть-Курдюмское шоссе, 23</Address>
 		<CarType>Новые</CarType>
 		<Availability>в наличии</Availability>
@@ -2476,25 +2318,29 @@
 		<CreditDiscount />
 		<InsuranceDiscount />
 		<MaxDiscount>290000</MaxDiscount>
-		<Color>Белый</Color>
+		<Color>Серебряный</Color>
 		<Images>
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/c887636d5eb6850a242defc152f2e73f.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/2be1c427f1fd2c925238f86062515394.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/a7351eb345033f980f9f3a75db7e8c07.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/b392838ed1a1e4b91dd6019696bc0511.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/4ac31cc31f699b68b757b804bd96df7c.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/2770c055cacd511c02a2f47e73804c9a.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/bb559071d71f6626fe2053422c751698.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/7c5d578d04608bcf1dc5ca8628abca41.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/6431504736d2b6678361a3876ee49ff3.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/fcd46a13cb0cc58cc576903cba4e0243.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/4718a9e96eac1799dc00b93b442fedcb.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/4853599e3d145e4e2138ff5b4703cdeb.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/310c603662d085b700d05c2d5c19b7f2.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/75accbe299fc66c0132c4e8f77b6db63.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/f58111687bfde25e37fdccb3672b921f.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/d3726efbd59a7c9ee66a77585d0474d5.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/a2677158c63d7ada83489ab33bdb5005.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/8e75e8a83e8efa465c5d9d96a6d58e2e.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/50f2a6c6c6af10576d30ae9fc3af6a44.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/0a268335a5ee17cd9ee414e5695e3670.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/aed21b4fad1a0fb97cdd14520b64e883.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/fba69f416dd1ef8460373983bbb8337c.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/9ef7ec39371c6498a0177dc335117c37.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/ba5359519c03065d2349ecf22b3a1417.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/978919e128c70bb8ea223d9a0a5f4935.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/699388935288a8cb28e7511bc1416220.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/f271189fb297debcbf1858b4b29426ad.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/2bee20ea59d97481eb6c8927cacf00e2.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/143d206bc78a04ab1c0c0e55f2376e54.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/9080668c8d6d97eddd17febf6902821a.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/82695d592518b3bf7883dd1f070c4e9c.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/8600e75401f0113caedaa2093643af6a.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/3b71b3896cd665421c87c64670304242.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/3a7d347d2888309c9ceb430da2ab6b7b.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/f73103b787498efed58a971f366f6435.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/f43fd3caa211bab031362ee71332661b.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/70f3657cde1345829d62679fd401842f.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/90d10a890a070da42ae9424c0de3d5f6.jpg" />
 		</Images>
 		<Make>Belgee</Make>
 		<Model>X50+</Model>
@@ -2508,12 +2354,174 @@
 		<BodyType>Внедорожник</BodyType>
 		<DriveType>Передний</DriveType>
 		<WheelType>Левый</WheelType>
-		<VIN>Y4K86C2Z9TB952022</VIN>
+		<VIN>Y4K86C2Z9TB953929</VIN>
 		<VideoURL />
 		<VideoFileURL />
 	</Ad>
 	<Ad>
-		<Id>95c2d184779398eae127495acb84ee9b</Id>
+		<Id>06ccd2813723b62594b85ada1f90b8dc</Id>
+		<Address>Саратов, Усть-Курдюмское шоссе, 23</Address>
+		<CarType>Новые</CarType>
+		<Availability>в наличии</Availability>
+		<OnlyOnAvito>Нет</OnlyOnAvito>
+		<Category>Автомобили</Category>
+		<Description>ЗИМНИЕ ШИНЫ В ПОДАРОК только до конца месяца!
+
+Партнер-Авто Саратов официальный дилер BELGEE в Саратове!
+
+ Наш адрес: Саратов, Усть-Курдюмское шоссе, зд. 23
+
+
+Услуги сервисного центра:
+
+⚡ сервисное обслуживание
+
+⚡ «шинный отель» 
+
+⚡ установка дополнительного оборудования и аксессуаров
+
+⚡ предоставляется гарантия качества 
+
+
+
+Услуги отдела продаж: 
+
+⚡ обмен Вашего автомобиля с пробегом на новый
+
+⚡ разнообразные маршруты пробной поездки на тестовых автомобилях
+
+
+
+Предоставляем нашим клиентам следующие возможности:
+
+⚡ приобрести автомобиль в Кредит или в Лизинг
+
+⚡ заключить договоры Страхования
+
+
+
+ Позвоните прямо сейчас и получите индивидуальные условия приобретения 
+
+❗Комфорт с гарантией качества до 5 лет или до 150 000 км ❗
+
+
+
+
+
+Указанная цена в договоре-купли продажи нового автомобиля получается: при одновременной покупке дополнительного оборудования, заключения договора страхования КАСКО и обмена вашего автомобиля на новый. Цена не включает стоимость дополнительного оборудования. 
+
+
+
+
+
+☝️ На цену нового автомобиля в договоре купли-продажи влияют:
+
+срок владения, оценка и название марки автомобиля с пробегом, который будет сдаваться в учет стоимости нового
+
+перечень дополнительного оборудования и аксессуаров, который будет приобретаться при покупке нового автомобиля
+
+стоимость договора страхования КАСКО, который будет приобретаться при покупке нового автомобиля
+
+
+
+В выше указанных расчетах стоимости автомобиля учтен следующий список дополнительного оборудования и аксессуаров:
+
+- защита картера двигателя
+
+- защитная сетка радиатора
+
+- коврики
+
+- брызговики
+
+- подкрылк
+
+- полная антикоррозионная обработка арок и дна автомобиля
+
+- сигнализация с автозапуском и управлением со смартфона
+
+❗❗ Список опций можно менять по согласованию с продавцом-консультантом ❗❗ 
+
+
+
+
+
+
+
+
+
+Выгоды:
+
+1. При покупке указанного дополнительного оборудования цена на новый автомобиль уменьшится на 160 т.р.(зависит от перечня приобретаемого дополнительного оборудования и аксессуаров).
+
+2. При сдаче автомобиля с пробегом цена на новый автомобиль уменьшится на 425 т.р. — (размер уменьшения зависит от срока владения, марки автомобиля с пробегом, его комплектации, года выпуска и технического состояния).
+
+3. При покупке полиса КАСКО цена на новый автомобиль в договоре уменьшится на 30 т.р. (размер уменьшения зависит от стоимости полиса, возраста и стажа допущенных к управлению водителей).
+
+
+
+
+
+☝️ Использование выгод не является условием приобретения автомобиля. Подробные условия предоставления выгод уточняйте у продавца-консультанта 
+
+
+
+☝️ При покупке автомобиля в кредит оценивайте свои финансовые возможности и риски, изучите все условия кредита (займа).
+
+
+
+☝️ Изложенная информация не является офертой, в том числе о комплектации автомобиля, носит исключительно справочный характер и может быть изменена. Все условия обязательств сторон определяются в заключаемом договоре купли продажи. Требуется согласование наличия, наименования и количества товара с продавцом-консультантом 
+
+
+
+☝️ Гарантия качества предоставляется продавцом. Некоторые компоненты автомобиля не покрываются гарантией.</Description>
+		<Price>2509990</Price>
+		<TradeinDiscount>100000</TradeinDiscount>
+		<CreditDiscount />
+		<InsuranceDiscount />
+		<MaxDiscount>290000</MaxDiscount>
+		<Color>Серебряный</Color>
+		<Images>
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/6417e210f7a7f34ccea5cb9fd4980a7d.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/5accd1533a6d559a2ca2b7e4223fbc12.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/95487ee838d516d84614312d6ed4828a.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/400bc43df61da85268b6951021c6fc37.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/be9b76a1295dfa866501ff282ae48564.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/3bc53ed2c4d49119895eddb85bcd945c.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/584745d2c7dfd584ac069cb90eb15d8c.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/33fdf3c697cb0c69465e73100ae7f496.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/6a7fd401e2778cf0b31dd6e07cf469ca.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/b74efbfbf6ea71dde74a13a409ce7110.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/f6e6fa2d1d8a20166cd301a506248e4d.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/35bab05586aa6e98629f616ad3b410b1.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/62f3c55bcdc9fe7baac8491067ef87e1.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/5a9d0b13f66216357bdbac1fa0523dde.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/f6fe823e7a8f532b909f7d0eafe0ade9.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/233f814c08ebfc55f6d24886f7dc6bec.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/d70bf29efcf672fb0eac953e757f5ba6.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/5359287dab22dde77029aad467d04d09.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/a471e9307afa7c186bfd4da965c28e0e.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/6b390e31d22fba2dbb149ee7a97271eb.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/c14ef051708e0bb43eaf024c025f666f.jpg" />
+		</Images>
+		<Make>Belgee</Make>
+		<Model>X50+</Model>
+		<GenerationId>22573975</GenerationId>
+		<ModificationId>22573976</ModificationId>
+		<ComplectationId>22574454</ComplectationId>
+		<FuelType>Бензин</FuelType>
+		<Transmission>Робот</Transmission>
+		<Year>2026</Year>
+		<Doors>5</Doors>
+		<BodyType>Внедорожник</BodyType>
+		<DriveType>Передний</DriveType>
+		<WheelType>Левый</WheelType>
+		<VIN>Y4K86C2Z9TB953932</VIN>
+		<VideoURL />
+		<VideoFileURL />
+	</Ad>
+	<Ad>
+		<Id>ac2873fe597cb4870754cfbf3956d26d</Id>
 		<Address>Саратов, Усть-Курдюмское шоссе, 23</Address>
 		<CarType>Новые</CarType>
 		<Availability>в наличии</Availability>
@@ -2636,22 +2644,27 @@
 		<MaxDiscount>290000</MaxDiscount>
 		<Color>Серый</Color>
 		<Images>
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/36ef34eb3b774f200b5d5c8b83df8c21.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/93631ea773a4d6f63c3de29c5982177e.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/5208f052f686d195fe7128a0472460ed.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/954ebad02a178714d16629b409764e86.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/e7485b0c5707c668db56d0e5e42f1074.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/c17ec5d9435a8af6edbf3a7c7222b62f.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/e6d464144ebf34bbed8d54ae85d3f058.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/f85ba6bef957d8387d18088f657224cd.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/c8d11693885facfaec0f6586fb0263e4.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/624746cd6ab3ce59d07e355f705d2738.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/f52459afc03c046105347ad11f30bea2.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/ceef0d854efd512694e3552693c2a1a5.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/8077a3a9831649508068086279e1a45e.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/e896c03caffe16ba45603dcc03f6db67.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/65d211c2b5f79ddd8aa9e9b869cb5f14.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/d1eff2a53fba5150a1868aa814db31d2.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/c871aa0e6c3c6e7fc2d3831d1616e755.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/98ca60435d4a982388f5cf97a2fdd947.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/1b4b2d8cf4f7c774421eaaad908bcbe4.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/49d08d1de910aba5fd2292f0c3055b48.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/44231f1473fefb1f1041472d3ec107a5.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/21dcd8730074db02abfc85f54f78828e.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/2e2966f8ee3c8b54a999b80bdf2fa824.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/05971e55bb30262c45471ca06771da44.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/d88ddef957732843d1c84cf4006beaed.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/fb43a6384cc1f73a00fc95f68426418a.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/d0ae48b9639dbe6f26548b1d2ec2308d.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/5f8c268fdde5fc454059990259641889.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/65a986abd306ea24c788a4dbfb191e27.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/2f0911899c9f44bdd0a3101853c6bcaa.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/974ea58ae4b169718de7346aeed94806.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/030923d2a60503bbdf90c7c28e73fd65.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/23e53c9a04ef10757705fe96a5ffdd63.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/817770fee0f5acf5b7f1e6fb6868306b.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/6898e5fd59edc8d13376fffe5bcdc4ef.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/c4b7118bf9bb00a1928a4602c4ff3f0f.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/e4496a641ea74be7aab5ac352c8458c4.jpg" />
 		</Images>
 		<Make>Belgee</Make>
 		<Model>X50+</Model>
@@ -2665,7 +2678,164 @@
 		<BodyType>Внедорожник</BodyType>
 		<DriveType>Передний</DriveType>
 		<WheelType>Левый</WheelType>
-		<VIN>Y4K86C2Z8TB951993</VIN>
+		<VIN>Y4K86C2Z7TB950771</VIN>
+		<VideoURL />
+		<VideoFileURL />
+	</Ad>
+	<Ad>
+		<Id>752c6f446bb6764091eb7a004955c70b</Id>
+		<Address>Саратов, Усть-Курдюмское шоссе, 23</Address>
+		<CarType>Новые</CarType>
+		<Availability>в наличии</Availability>
+		<OnlyOnAvito>Нет</OnlyOnAvito>
+		<Category>Автомобили</Category>
+		<Description>ЗИМНИЕ ШИНЫ В ПОДАРОК только до конца месяца!
+
+Партнер-Авто Саратов официальный дилер BELGEE в Саратове!
+
+ Наш адрес: Саратов, Усть-Курдюмское шоссе, зд. 23
+
+
+Услуги сервисного центра:
+
+⚡ сервисное обслуживание
+
+⚡ «шинный отель» 
+
+⚡ установка дополнительного оборудования и аксессуаров
+
+⚡ предоставляется гарантия качества 
+
+
+
+Услуги отдела продаж: 
+
+⚡ обмен Вашего автомобиля с пробегом на новый
+
+⚡ разнообразные маршруты пробной поездки на тестовых автомобилях
+
+
+
+Предоставляем нашим клиентам следующие возможности:
+
+⚡ приобрести автомобиль в Кредит или в Лизинг
+
+⚡ заключить договоры Страхования
+
+
+
+ Позвоните прямо сейчас и получите индивидуальные условия приобретения 
+
+❗Комфорт с гарантией качества до 5 лет или до 150 000 км ❗
+
+
+
+
+
+Указанная цена в договоре-купли продажи нового автомобиля получается: при одновременной покупке дополнительного оборудования, заключения договора страхования КАСКО и обмена вашего автомобиля на новый. Цена не включает стоимость дополнительного оборудования. 
+
+
+
+
+
+☝️ На цену нового автомобиля в договоре купли-продажи влияют:
+
+срок владения, оценка и название марки автомобиля с пробегом, который будет сдаваться в учет стоимости нового
+
+перечень дополнительного оборудования и аксессуаров, который будет приобретаться при покупке нового автомобиля
+
+стоимость договора страхования КАСКО, который будет приобретаться при покупке нового автомобиля
+
+
+
+В выше указанных расчетах стоимости автомобиля учтен следующий список дополнительного оборудования и аксессуаров:
+
+- защита картера двигателя
+
+- защитная сетка радиатора
+
+- коврики
+
+- брызговики
+
+- подкрылк
+
+- полная антикоррозионная обработка арок и дна автомобиля
+
+- сигнализация с автозапуском и управлением со смартфона
+
+❗❗ Список опций можно менять по согласованию с продавцом-консультантом ❗❗ 
+
+
+
+
+
+
+
+
+
+Выгоды:
+
+1. При покупке указанного дополнительного оборудования цена на новый автомобиль уменьшится на 160 т.р.(зависит от перечня приобретаемого дополнительного оборудования и аксессуаров).
+
+2. При сдаче автомобиля с пробегом цена на новый автомобиль уменьшится на 425 т.р. — (размер уменьшения зависит от срока владения, марки автомобиля с пробегом, его комплектации, года выпуска и технического состояния).
+
+3. При покупке полиса КАСКО цена на новый автомобиль в договоре уменьшится на 30 т.р. (размер уменьшения зависит от стоимости полиса, возраста и стажа допущенных к управлению водителей).
+
+
+
+
+
+☝️ Использование выгод не является условием приобретения автомобиля. Подробные условия предоставления выгод уточняйте у продавца-консультанта 
+
+
+
+☝️ При покупке автомобиля в кредит оценивайте свои финансовые возможности и риски, изучите все условия кредита (займа).
+
+
+
+☝️ Изложенная информация не является офертой, в том числе о комплектации автомобиля, носит исключительно справочный характер и может быть изменена. Все условия обязательств сторон определяются в заключаемом договоре купли продажи. Требуется согласование наличия, наименования и количества товара с продавцом-консультантом 
+
+
+
+☝️ Гарантия качества предоставляется продавцом. Некоторые компоненты автомобиля не покрываются гарантией.</Description>
+		<Price>2509990</Price>
+		<TradeinDiscount>100000</TradeinDiscount>
+		<CreditDiscount />
+		<InsuranceDiscount />
+		<MaxDiscount>290000</MaxDiscount>
+		<Color>Серый</Color>
+		<Images>
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/f4eaa06e3ffdafd51e7f5596cf16d645.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/a432eb2f141fcfab6969f078db345ede.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/03fa070e2b28ab36cb10d63d8fcd9c67.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/8f6db51cb32e9b7404efbf8c3d5b67a7.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/a23f89e5579d60e239080ba8545a8ea8.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/cfb0ccd3671fdc2cc67c45df045daa8b.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/473e2722bea337ba73a57c29c14838c9.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/7a678f616d0facc0de905675eed04bad.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/07b99dc59671fd8ef32cd2d9fbae15b9.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/a28bc5bddaf7cf1daa6f11e50282bff1.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/ded491f54f15b5683bcec9ab2532bf46.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/6312c38ef77af9efac746b6c8f260d21.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/58d1a3a12068fb8ad99e6bec68caa835.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/76ec780ae6038881b69b628663b0cdeb.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/e927332d978fad0490e518293a36e44a.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/3f994f2c674d161921206603738ca6fe.jpg" />
+		</Images>
+		<Make>Belgee</Make>
+		<Model>X50+</Model>
+		<GenerationId>22573975</GenerationId>
+		<ModificationId>22573976</ModificationId>
+		<ComplectationId>22574454</ComplectationId>
+		<FuelType>Бензин</FuelType>
+		<Transmission>Робот</Transmission>
+		<Year>2026</Year>
+		<Doors>5</Doors>
+		<BodyType>Внедорожник</BodyType>
+		<DriveType>Передний</DriveType>
+		<WheelType>Левый</WheelType>
+		<VIN>Y4K86C2Z7TB949166</VIN>
 		<VideoURL />
 		<VideoFileURL />
 	</Ad>
@@ -3279,7 +3449,7 @@
 		<VideoFileURL />
 	</Ad>
 	<Ad>
-		<Id>6a40db9e90777b9e1c80460760a7cd41</Id>
+		<Id>95c2d184779398eae127495acb84ee9b</Id>
 		<Address>Саратов, Усть-Курдюмское шоссе, 23</Address>
 		<CarType>Новые</CarType>
 		<Availability>в наличии</Availability>
@@ -3400,29 +3570,24 @@
 		<CreditDiscount />
 		<InsuranceDiscount />
 		<MaxDiscount>290000</MaxDiscount>
-		<Color>Серебряный</Color>
+		<Color>Серый</Color>
 		<Images>
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/8e75e8a83e8efa465c5d9d96a6d58e2e.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/50f2a6c6c6af10576d30ae9fc3af6a44.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/0a268335a5ee17cd9ee414e5695e3670.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/aed21b4fad1a0fb97cdd14520b64e883.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/fba69f416dd1ef8460373983bbb8337c.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/9ef7ec39371c6498a0177dc335117c37.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/ba5359519c03065d2349ecf22b3a1417.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/978919e128c70bb8ea223d9a0a5f4935.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/699388935288a8cb28e7511bc1416220.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/f271189fb297debcbf1858b4b29426ad.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/2bee20ea59d97481eb6c8927cacf00e2.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/143d206bc78a04ab1c0c0e55f2376e54.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/9080668c8d6d97eddd17febf6902821a.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/82695d592518b3bf7883dd1f070c4e9c.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/8600e75401f0113caedaa2093643af6a.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/3b71b3896cd665421c87c64670304242.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/3a7d347d2888309c9ceb430da2ab6b7b.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/f73103b787498efed58a971f366f6435.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/f43fd3caa211bab031362ee71332661b.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/70f3657cde1345829d62679fd401842f.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953929/90d10a890a070da42ae9424c0de3d5f6.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/36ef34eb3b774f200b5d5c8b83df8c21.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/93631ea773a4d6f63c3de29c5982177e.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/5208f052f686d195fe7128a0472460ed.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/954ebad02a178714d16629b409764e86.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/e7485b0c5707c668db56d0e5e42f1074.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/c17ec5d9435a8af6edbf3a7c7222b62f.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/e6d464144ebf34bbed8d54ae85d3f058.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/f85ba6bef957d8387d18088f657224cd.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/c8d11693885facfaec0f6586fb0263e4.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/624746cd6ab3ce59d07e355f705d2738.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/f52459afc03c046105347ad11f30bea2.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/ceef0d854efd512694e3552693c2a1a5.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/8077a3a9831649508068086279e1a45e.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/e896c03caffe16ba45603dcc03f6db67.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/65d211c2b5f79ddd8aa9e9b869cb5f14.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z8TB951993/d1eff2a53fba5150a1868aa814db31d2.jpg" />
 		</Images>
 		<Make>Belgee</Make>
 		<Model>X50+</Model>
@@ -3436,12 +3601,12 @@
 		<BodyType>Внедорожник</BodyType>
 		<DriveType>Передний</DriveType>
 		<WheelType>Левый</WheelType>
-		<VIN>Y4K86C2Z9TB953929</VIN>
+		<VIN>Y4K86C2Z8TB951993</VIN>
 		<VideoURL />
 		<VideoFileURL />
 	</Ad>
 	<Ad>
-		<Id>06ccd2813723b62594b85ada1f90b8dc</Id>
+		<Id>79b37015ab2d45b652f6450cdee71d3f</Id>
 		<Address>Саратов, Усть-Курдюмское шоссе, 23</Address>
 		<CarType>Новые</CarType>
 		<Availability>в наличии</Availability>
@@ -3562,29 +3727,25 @@
 		<CreditDiscount />
 		<InsuranceDiscount />
 		<MaxDiscount>290000</MaxDiscount>
-		<Color>Серебряный</Color>
+		<Color>Белый</Color>
 		<Images>
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/6417e210f7a7f34ccea5cb9fd4980a7d.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/5accd1533a6d559a2ca2b7e4223fbc12.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/95487ee838d516d84614312d6ed4828a.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/400bc43df61da85268b6951021c6fc37.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/be9b76a1295dfa866501ff282ae48564.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/3bc53ed2c4d49119895eddb85bcd945c.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/584745d2c7dfd584ac069cb90eb15d8c.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/33fdf3c697cb0c69465e73100ae7f496.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/6a7fd401e2778cf0b31dd6e07cf469ca.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/b74efbfbf6ea71dde74a13a409ce7110.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/f6e6fa2d1d8a20166cd301a506248e4d.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/35bab05586aa6e98629f616ad3b410b1.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/62f3c55bcdc9fe7baac8491067ef87e1.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/5a9d0b13f66216357bdbac1fa0523dde.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/f6fe823e7a8f532b909f7d0eafe0ade9.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/233f814c08ebfc55f6d24886f7dc6bec.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/d70bf29efcf672fb0eac953e757f5ba6.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/5359287dab22dde77029aad467d04d09.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/a471e9307afa7c186bfd4da965c28e0e.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/6b390e31d22fba2dbb149ee7a97271eb.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB953932/c14ef051708e0bb43eaf024c025f666f.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/c887636d5eb6850a242defc152f2e73f.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/2be1c427f1fd2c925238f86062515394.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/a7351eb345033f980f9f3a75db7e8c07.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/b392838ed1a1e4b91dd6019696bc0511.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/4ac31cc31f699b68b757b804bd96df7c.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/2770c055cacd511c02a2f47e73804c9a.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/bb559071d71f6626fe2053422c751698.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/7c5d578d04608bcf1dc5ca8628abca41.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/6431504736d2b6678361a3876ee49ff3.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/fcd46a13cb0cc58cc576903cba4e0243.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/4718a9e96eac1799dc00b93b442fedcb.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/4853599e3d145e4e2138ff5b4703cdeb.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/310c603662d085b700d05c2d5c19b7f2.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/75accbe299fc66c0132c4e8f77b6db63.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/f58111687bfde25e37fdccb3672b921f.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/d3726efbd59a7c9ee66a77585d0474d5.jpg" />
+			<Image url="https://photo.toyotasever.ru/Y4K86C2Z9TB952022/a2677158c63d7ada83489ab33bdb5005.jpg" />
 		</Images>
 		<Make>Belgee</Make>
 		<Model>X50+</Model>
@@ -3598,7 +3759,7 @@
 		<BodyType>Внедорожник</BodyType>
 		<DriveType>Передний</DriveType>
 		<WheelType>Левый</WheelType>
-		<VIN>Y4K86C2Z9TB953932</VIN>
+		<VIN>Y4K86C2Z9TB952022</VIN>
 		<VideoURL />
 		<VideoFileURL />
 	</Ad>
@@ -3757,325 +3918,6 @@
 		<DriveType>Передний</DriveType>
 		<WheelType>Левый</WheelType>
 		<VIN>Y4K86C2Z5TB952034</VIN>
-		<VideoURL />
-		<VideoFileURL />
-	</Ad>
-	<Ad>
-		<Id>752c6f446bb6764091eb7a004955c70b</Id>
-		<Address>Саратов, Усть-Курдюмское шоссе, 23</Address>
-		<CarType>Новые</CarType>
-		<Availability>в наличии</Availability>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<Category>Автомобили</Category>
-		<Description>ЗИМНИЕ ШИНЫ В ПОДАРОК только до конца месяца!
-
-Партнер-Авто Саратов официальный дилер BELGEE в Саратове!
-
- Наш адрес: Саратов, Усть-Курдюмское шоссе, зд. 23
-
-
-Услуги сервисного центра:
-
-⚡ сервисное обслуживание
-
-⚡ «шинный отель» 
-
-⚡ установка дополнительного оборудования и аксессуаров
-
-⚡ предоставляется гарантия качества 
-
-
-
-Услуги отдела продаж: 
-
-⚡ обмен Вашего автомобиля с пробегом на новый
-
-⚡ разнообразные маршруты пробной поездки на тестовых автомобилях
-
-
-
-Предоставляем нашим клиентам следующие возможности:
-
-⚡ приобрести автомобиль в Кредит или в Лизинг
-
-⚡ заключить договоры Страхования
-
-
-
- Позвоните прямо сейчас и получите индивидуальные условия приобретения 
-
-❗Комфорт с гарантией качества до 5 лет или до 150 000 км ❗
-
-
-
-
-
-Указанная цена в договоре-купли продажи нового автомобиля получается: при одновременной покупке дополнительного оборудования, заключения договора страхования КАСКО и обмена вашего автомобиля на новый. Цена не включает стоимость дополнительного оборудования. 
-
-
-
-
-
-☝️ На цену нового автомобиля в договоре купли-продажи влияют:
-
-срок владения, оценка и название марки автомобиля с пробегом, который будет сдаваться в учет стоимости нового
-
-перечень дополнительного оборудования и аксессуаров, который будет приобретаться при покупке нового автомобиля
-
-стоимость договора страхования КАСКО, который будет приобретаться при покупке нового автомобиля
-
-
-
-В выше указанных расчетах стоимости автомобиля учтен следующий список дополнительного оборудования и аксессуаров:
-
-- защита картера двигателя
-
-- защитная сетка радиатора
-
-- коврики
-
-- брызговики
-
-- подкрылк
-
-- полная антикоррозионная обработка арок и дна автомобиля
-
-- сигнализация с автозапуском и управлением со смартфона
-
-❗❗ Список опций можно менять по согласованию с продавцом-консультантом ❗❗ 
-
-
-
-
-
-
-
-
-
-Выгоды:
-
-1. При покупке указанного дополнительного оборудования цена на новый автомобиль уменьшится на 160 т.р.(зависит от перечня приобретаемого дополнительного оборудования и аксессуаров).
-
-2. При сдаче автомобиля с пробегом цена на новый автомобиль уменьшится на 425 т.р. — (размер уменьшения зависит от срока владения, марки автомобиля с пробегом, его комплектации, года выпуска и технического состояния).
-
-3. При покупке полиса КАСКО цена на новый автомобиль в договоре уменьшится на 30 т.р. (размер уменьшения зависит от стоимости полиса, возраста и стажа допущенных к управлению водителей).
-
-
-
-
-
-☝️ Использование выгод не является условием приобретения автомобиля. Подробные условия предоставления выгод уточняйте у продавца-консультанта 
-
-
-
-☝️ При покупке автомобиля в кредит оценивайте свои финансовые возможности и риски, изучите все условия кредита (займа).
-
-
-
-☝️ Изложенная информация не является офертой, в том числе о комплектации автомобиля, носит исключительно справочный характер и может быть изменена. Все условия обязательств сторон определяются в заключаемом договоре купли продажи. Требуется согласование наличия, наименования и количества товара с продавцом-консультантом 
-
-
-
-☝️ Гарантия качества предоставляется продавцом. Некоторые компоненты автомобиля не покрываются гарантией.</Description>
-		<Price>2509990</Price>
-		<TradeinDiscount>100000</TradeinDiscount>
-		<CreditDiscount />
-		<InsuranceDiscount />
-		<MaxDiscount>290000</MaxDiscount>
-		<Color>Серый</Color>
-		<Images>
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/f4eaa06e3ffdafd51e7f5596cf16d645.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/a432eb2f141fcfab6969f078db345ede.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/03fa070e2b28ab36cb10d63d8fcd9c67.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/8f6db51cb32e9b7404efbf8c3d5b67a7.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/a23f89e5579d60e239080ba8545a8ea8.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/cfb0ccd3671fdc2cc67c45df045daa8b.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/473e2722bea337ba73a57c29c14838c9.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/7a678f616d0facc0de905675eed04bad.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/07b99dc59671fd8ef32cd2d9fbae15b9.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/a28bc5bddaf7cf1daa6f11e50282bff1.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/ded491f54f15b5683bcec9ab2532bf46.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/6312c38ef77af9efac746b6c8f260d21.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/58d1a3a12068fb8ad99e6bec68caa835.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/76ec780ae6038881b69b628663b0cdeb.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/e927332d978fad0490e518293a36e44a.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB949166/3f994f2c674d161921206603738ca6fe.jpg" />
-		</Images>
-		<Make>Belgee</Make>
-		<Model>X50+</Model>
-		<GenerationId>22573975</GenerationId>
-		<ModificationId>22573976</ModificationId>
-		<ComplectationId>22574454</ComplectationId>
-		<FuelType>Бензин</FuelType>
-		<Transmission>Робот</Transmission>
-		<Year>2026</Year>
-		<Doors>5</Doors>
-		<BodyType>Внедорожник</BodyType>
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<VIN>Y4K86C2Z7TB949166</VIN>
-		<VideoURL />
-		<VideoFileURL />
-	</Ad>
-	<Ad>
-		<Id>ac2873fe597cb4870754cfbf3956d26d</Id>
-		<Address>Саратов, Усть-Курдюмское шоссе, 23</Address>
-		<CarType>Новые</CarType>
-		<Availability>в наличии</Availability>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<Category>Автомобили</Category>
-		<Description>ЗИМНИЕ ШИНЫ В ПОДАРОК только до конца месяца!
-
-Партнер-Авто Саратов официальный дилер BELGEE в Саратове!
-
- Наш адрес: Саратов, Усть-Курдюмское шоссе, зд. 23
-
-
-Услуги сервисного центра:
-
-⚡ сервисное обслуживание
-
-⚡ «шинный отель» 
-
-⚡ установка дополнительного оборудования и аксессуаров
-
-⚡ предоставляется гарантия качества 
-
-
-
-Услуги отдела продаж: 
-
-⚡ обмен Вашего автомобиля с пробегом на новый
-
-⚡ разнообразные маршруты пробной поездки на тестовых автомобилях
-
-
-
-Предоставляем нашим клиентам следующие возможности:
-
-⚡ приобрести автомобиль в Кредит или в Лизинг
-
-⚡ заключить договоры Страхования
-
-
-
- Позвоните прямо сейчас и получите индивидуальные условия приобретения 
-
-❗Комфорт с гарантией качества до 5 лет или до 150 000 км ❗
-
-
-
-
-
-Указанная цена в договоре-купли продажи нового автомобиля получается: при одновременной покупке дополнительного оборудования, заключения договора страхования КАСКО и обмена вашего автомобиля на новый. Цена не включает стоимость дополнительного оборудования. 
-
-
-
-
-
-☝️ На цену нового автомобиля в договоре купли-продажи влияют:
-
-срок владения, оценка и название марки автомобиля с пробегом, который будет сдаваться в учет стоимости нового
-
-перечень дополнительного оборудования и аксессуаров, который будет приобретаться при покупке нового автомобиля
-
-стоимость договора страхования КАСКО, который будет приобретаться при покупке нового автомобиля
-
-
-
-В выше указанных расчетах стоимости автомобиля учтен следующий список дополнительного оборудования и аксессуаров:
-
-- защита картера двигателя
-
-- защитная сетка радиатора
-
-- коврики
-
-- брызговики
-
-- подкрылк
-
-- полная антикоррозионная обработка арок и дна автомобиля
-
-- сигнализация с автозапуском и управлением со смартфона
-
-❗❗ Список опций можно менять по согласованию с продавцом-консультантом ❗❗ 
-
-
-
-
-
-
-
-
-
-Выгоды:
-
-1. При покупке указанного дополнительного оборудования цена на новый автомобиль уменьшится на 160 т.р.(зависит от перечня приобретаемого дополнительного оборудования и аксессуаров).
-
-2. При сдаче автомобиля с пробегом цена на новый автомобиль уменьшится на 425 т.р. — (размер уменьшения зависит от срока владения, марки автомобиля с пробегом, его комплектации, года выпуска и технического состояния).
-
-3. При покупке полиса КАСКО цена на новый автомобиль в договоре уменьшится на 30 т.р. (размер уменьшения зависит от стоимости полиса, возраста и стажа допущенных к управлению водителей).
-
-
-
-
-
-☝️ Использование выгод не является условием приобретения автомобиля. Подробные условия предоставления выгод уточняйте у продавца-консультанта 
-
-
-
-☝️ При покупке автомобиля в кредит оценивайте свои финансовые возможности и риски, изучите все условия кредита (займа).
-
-
-
-☝️ Изложенная информация не является офертой, в том числе о комплектации автомобиля, носит исключительно справочный характер и может быть изменена. Все условия обязательств сторон определяются в заключаемом договоре купли продажи. Требуется согласование наличия, наименования и количества товара с продавцом-консультантом 
-
-
-
-☝️ Гарантия качества предоставляется продавцом. Некоторые компоненты автомобиля не покрываются гарантией.</Description>
-		<Price>2509990</Price>
-		<TradeinDiscount>100000</TradeinDiscount>
-		<CreditDiscount />
-		<InsuranceDiscount />
-		<MaxDiscount>290000</MaxDiscount>
-		<Color>Серый</Color>
-		<Images>
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/c871aa0e6c3c6e7fc2d3831d1616e755.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/98ca60435d4a982388f5cf97a2fdd947.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/1b4b2d8cf4f7c774421eaaad908bcbe4.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/49d08d1de910aba5fd2292f0c3055b48.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/44231f1473fefb1f1041472d3ec107a5.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/21dcd8730074db02abfc85f54f78828e.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/2e2966f8ee3c8b54a999b80bdf2fa824.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/05971e55bb30262c45471ca06771da44.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/d88ddef957732843d1c84cf4006beaed.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/fb43a6384cc1f73a00fc95f68426418a.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/d0ae48b9639dbe6f26548b1d2ec2308d.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/5f8c268fdde5fc454059990259641889.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/65a986abd306ea24c788a4dbfb191e27.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/2f0911899c9f44bdd0a3101853c6bcaa.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/974ea58ae4b169718de7346aeed94806.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/030923d2a60503bbdf90c7c28e73fd65.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/23e53c9a04ef10757705fe96a5ffdd63.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/817770fee0f5acf5b7f1e6fb6868306b.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/6898e5fd59edc8d13376fffe5bcdc4ef.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/c4b7118bf9bb00a1928a4602c4ff3f0f.jpg" />
-			<Image url="https://photo.toyotasever.ru/Y4K86C2Z7TB950771/e4496a641ea74be7aab5ac352c8458c4.jpg" />
-		</Images>
-		<Make>Belgee</Make>
-		<Model>X50+</Model>
-		<GenerationId>22573975</GenerationId>
-		<ModificationId>22573976</ModificationId>
-		<ComplectationId>22574454</ComplectationId>
-		<FuelType>Бензин</FuelType>
-		<Transmission>Робот</Transmission>
-		<Year>2026</Year>
-		<Doors>5</Doors>
-		<BodyType>Внедорожник</BodyType>
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<VIN>Y4K86C2Z7TB950771</VIN>
 		<VideoURL />
 		<VideoFileURL />
 	</Ad>
@@ -4379,6 +4221,146 @@
 		<DriveType>Передний</DriveType>
 		<WheelType>Левый</WheelType>
 		<VIN>Y4K8722Z6TB321378</VIN>
+		<VideoURL />
+		<VideoFileURL />
+	</Ad>
+	<Ad>
+		<Id>f845b607d5f71170a755b91e76622fbb</Id>
+		<Address>Саратов, Усть-Курдюмское шоссе, 23</Address>
+		<CarType>Новые</CarType>
+		<Availability>в наличии</Availability>
+		<OnlyOnAvito>Нет</OnlyOnAvito>
+		<Category>Автомобили</Category>
+		<Description>ЗИМНИЕ ШИНЫ В ПОДАРОК только до конца месяца!
+
+Партнер-Авто Саратов официальный дилер BELGEE в Саратове!
+
+ Наш адрес: Саратов, Усть-Курдюмское шоссе, зд. 23
+
+
+Услуги сервисного центра:
+
+⚡ сервисное обслуживание
+
+⚡ «шинный отель» 
+
+⚡ установка дополнительного оборудования и аксессуаров
+
+⚡ предоставляется гарантия качества 
+
+
+
+Услуги отдела продаж: 
+
+⚡ обмен Вашего автомобиля с пробегом на новый
+
+⚡ разнообразные маршруты пробной поездки на тестовых автомобилях
+
+
+
+Предоставляем нашим клиентам следующие возможности:
+
+⚡ приобрести автомобиль в Кредит или в Лизинг
+
+⚡ заключить договоры Страхования
+
+
+
+ Позвоните прямо сейчас и получите индивидуальные условия приобретения 
+
+❗Комфорт с гарантией качества до 5 лет или до 150 000 км ❗
+
+
+
+
+
+Указанная цена в договоре-купли продажи нового автомобиля получается: при одновременной покупке дополнительного оборудования, заключения договора страхования КАСКО и обмена вашего автомобиля на новый. Цена не включает стоимость дополнительного оборудования. 
+
+
+
+
+
+☝️ На цену нового автомобиля в договоре купли-продажи влияют:
+
+срок владения, оценка и название марки автомобиля с пробегом, который будет сдаваться в учет стоимости нового
+
+перечень дополнительного оборудования и аксессуаров, который будет приобретаться при покупке нового автомобиля
+
+стоимость договора страхования КАСКО, который будет приобретаться при покупке нового автомобиля
+
+
+
+В выше указанных расчетах стоимости автомобиля учтен следующий список дополнительного оборудования и аксессуаров:
+
+- защита картера двигателя
+
+- защитная сетка радиатора
+
+- коврики
+
+- брызговики
+
+- подкрылк
+
+- полная антикоррозионная обработка арок и дна автомобиля
+
+- сигнализация с автозапуском и управлением со смартфона
+
+❗❗ Список опций можно менять по согласованию с продавцом-консультантом ❗❗ 
+
+
+
+
+
+
+
+
+
+Выгоды:
+
+1. При покупке указанного дополнительного оборудования цена на новый автомобиль уменьшится на 160 т.р.(зависит от перечня приобретаемого дополнительного оборудования и аксессуаров).
+
+2. При сдаче автомобиля с пробегом цена на новый автомобиль уменьшится на 425 т.р. — (размер уменьшения зависит от срока владения, марки автомобиля с пробегом, его комплектации, года выпуска и технического состояния).
+
+3. При покупке полиса КАСКО цена на новый автомобиль в договоре уменьшится на 30 т.р. (размер уменьшения зависит от стоимости полиса, возраста и стажа допущенных к управлению водителей).
+
+
+
+
+
+☝️ Использование выгод не является условием приобретения автомобиля. Подробные условия предоставления выгод уточняйте у продавца-консультанта 
+
+
+
+☝️ При покупке автомобиля в кредит оценивайте свои финансовые возможности и риски, изучите все условия кредита (займа).
+
+
+
+☝️ Изложенная информация не является офертой, в том числе о комплектации автомобиля, носит исключительно справочный характер и может быть изменена. Все условия обязательств сторон определяются в заключаемом договоре купли продажи. Требуется согласование наличия, наименования и количества товара с продавцом-консультантом 
+
+
+
+☝️ Гарантия качества предоставляется продавцом. Некоторые компоненты автомобиля не покрываются гарантией.</Description>
+		<Price>2745990</Price>
+		<TradeinDiscount>80000</TradeinDiscount>
+		<CreditDiscount>150000</CreditDiscount>
+		<InsuranceDiscount />
+		<MaxDiscount>655000</MaxDiscount>
+		<Color>Серебряный</Color>
+		<Images />
+		<Make>Belgee</Make>
+		<Model>X70</Model>
+		<GenerationId>22038108</GenerationId>
+		<ModificationId>22060438</ModificationId>
+		<ComplectationId>22060440</ComplectationId>
+		<FuelType>Бензин</FuelType>
+		<Transmission>Автомат</Transmission>
+		<Year>2026</Year>
+		<Doors>5</Doors>
+		<BodyType>Внедорожник</BodyType>
+		<DriveType>Передний</DriveType>
+		<WheelType>Левый</WheelType>
+		<VIN>Y4K8722Z4TB322156</VIN>
 		<VideoURL />
 		<VideoFileURL />
 	</Ad>
@@ -4939,146 +4921,6 @@
 		<DriveType>Передний</DriveType>
 		<WheelType>Левый</WheelType>
 		<VIN>Y4K8722Z8TB321303</VIN>
-		<VideoURL />
-		<VideoFileURL />
-	</Ad>
-	<Ad>
-		<Id>f845b607d5f71170a755b91e76622fbb</Id>
-		<Address>Саратов, Усть-Курдюмское шоссе, 23</Address>
-		<CarType>Новые</CarType>
-		<Availability>в наличии</Availability>
-		<OnlyOnAvito>Нет</OnlyOnAvito>
-		<Category>Автомобили</Category>
-		<Description>ЗИМНИЕ ШИНЫ В ПОДАРОК только до конца месяца!
-
-Партнер-Авто Саратов официальный дилер BELGEE в Саратове!
-
- Наш адрес: Саратов, Усть-Курдюмское шоссе, зд. 23
-
-
-Услуги сервисного центра:
-
-⚡ сервисное обслуживание
-
-⚡ «шинный отель» 
-
-⚡ установка дополнительного оборудования и аксессуаров
-
-⚡ предоставляется гарантия качества 
-
-
-
-Услуги отдела продаж: 
-
-⚡ обмен Вашего автомобиля с пробегом на новый
-
-⚡ разнообразные маршруты пробной поездки на тестовых автомобилях
-
-
-
-Предоставляем нашим клиентам следующие возможности:
-
-⚡ приобрести автомобиль в Кредит или в Лизинг
-
-⚡ заключить договоры Страхования
-
-
-
- Позвоните прямо сейчас и получите индивидуальные условия приобретения 
-
-❗Комфорт с гарантией качества до 5 лет или до 150 000 км ❗
-
-
-
-
-
-Указанная цена в договоре-купли продажи нового автомобиля получается: при одновременной покупке дополнительного оборудования, заключения договора страхования КАСКО и обмена вашего автомобиля на новый. Цена не включает стоимость дополнительного оборудования. 
-
-
-
-
-
-☝️ На цену нового автомобиля в договоре купли-продажи влияют:
-
-срок владения, оценка и название марки автомобиля с пробегом, который будет сдаваться в учет стоимости нового
-
-перечень дополнительного оборудования и аксессуаров, который будет приобретаться при покупке нового автомобиля
-
-стоимость договора страхования КАСКО, который будет приобретаться при покупке нового автомобиля
-
-
-
-В выше указанных расчетах стоимости автомобиля учтен следующий список дополнительного оборудования и аксессуаров:
-
-- защита картера двигателя
-
-- защитная сетка радиатора
-
-- коврики
-
-- брызговики
-
-- подкрылк
-
-- полная антикоррозионная обработка арок и дна автомобиля
-
-- сигнализация с автозапуском и управлением со смартфона
-
-❗❗ Список опций можно менять по согласованию с продавцом-консультантом ❗❗ 
-
-
-
-
-
-
-
-
-
-Выгоды:
-
-1. При покупке указанного дополнительного оборудования цена на новый автомобиль уменьшится на 160 т.р.(зависит от перечня приобретаемого дополнительного оборудования и аксессуаров).
-
-2. При сдаче автомобиля с пробегом цена на новый автомобиль уменьшится на 425 т.р. — (размер уменьшения зависит от срока владения, марки автомобиля с пробегом, его комплектации, года выпуска и технического состояния).
-
-3. При покупке полиса КАСКО цена на новый автомобиль в договоре уменьшится на 30 т.р. (размер уменьшения зависит от стоимости полиса, возраста и стажа допущенных к управлению водителей).
-
-
-
-
-
-☝️ Использование выгод не является условием приобретения автомобиля. Подробные условия предоставления выгод уточняйте у продавца-консультанта 
-
-
-
-☝️ При покупке автомобиля в кредит оценивайте свои финансовые возможности и риски, изучите все условия кредита (займа).
-
-
-
-☝️ Изложенная информация не является офертой, в том числе о комплектации автомобиля, носит исключительно справочный характер и может быть изменена. Все условия обязательств сторон определяются в заключаемом договоре купли продажи. Требуется согласование наличия, наименования и количества товара с продавцом-консультантом 
-
-
-
-☝️ Гарантия качества предоставляется продавцом. Некоторые компоненты автомобиля не покрываются гарантией.</Description>
-		<Price>2745990</Price>
-		<TradeinDiscount>80000</TradeinDiscount>
-		<CreditDiscount>150000</CreditDiscount>
-		<InsuranceDiscount />
-		<MaxDiscount>655000</MaxDiscount>
-		<Color>Серебряный</Color>
-		<Images />
-		<Make>Belgee</Make>
-		<Model>X70</Model>
-		<GenerationId>22038108</GenerationId>
-		<ModificationId>22060438</ModificationId>
-		<ComplectationId>22060440</ComplectationId>
-		<FuelType>Бензин</FuelType>
-		<Transmission>Автомат</Transmission>
-		<Year>2026</Year>
-		<Doors>5</Doors>
-		<BodyType>Внедорожник</BodyType>
-		<DriveType>Передний</DriveType>
-		<WheelType>Левый</WheelType>
-		<VIN>Y4K8722Z4TB322156</VIN>
 		<VideoURL />
 		<VideoFileURL />
 	</Ad>
