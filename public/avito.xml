@@ -421,10 +421,10 @@
 
 ☝️ Гарантия качества предоставляется продавцом. Некоторые компоненты автомобиля не покрываются гарантией.</Description>
 		<Price>2199990</Price>
-		<TradeinDiscount>100000</TradeinDiscount>
+		<TradeinDiscount />
 		<CreditDiscount />
 		<InsuranceDiscount />
-		<MaxDiscount>100000</MaxDiscount>
+		<MaxDiscount />
 		<Color>Серый</Color>
 		<Images />
 		<Make>Belgee</Make>
